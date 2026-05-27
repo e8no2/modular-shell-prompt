@@ -1,0 +1,12 @@
+{
+  "segments": ["exit_code", "user_host", "cwd", "git"],
+  "colors": {
+    "exit_ok": "32",
+    "exit_fail": "31",
+    "user_host": "2",
+    "cwd": "34",
+    "git": "35"
+  },
+  "separator": " ",
+  "max_cwd_depth": 3
+}
